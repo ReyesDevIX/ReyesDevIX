@@ -1,4 +1,4 @@
-**# Hola, soy Ismael
+# Hola, soy Ismael
 
 ### Desarrollador web en formación
 
